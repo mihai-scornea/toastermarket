@@ -1,0 +1,137 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+* {
+ font-size: 100%;
+ font-family: Arial;
+}
+
+body {
+    font-size: 120%;
+    background: #F8F8FF;
+    text-align: center;
+}
+
+form, .content {
+    width: 30%;
+    margin: 0px auto;
+    padding: 20px;
+    border: 1px solid #B0C4DE;
+    background: white;
+    border-radius: 0px 0px 10px 10px;
+}
+
+.site-title{
+    font-size: 200%;
+}
+
+.input-group {
+    margin: 10px 0px 10px 0px;
+}
+
+.input-group label {
+    display: block;
+    text-align: left;
+    margin: 3px;
+}
+
+.input-group input {
+    height: 30px;
+    width: 93%;
+    padding: 5px 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+
+
+.btn {
+    text-decoration: none;
+    padding: 5px 10px 5px 10px;
+    font-size: 15px;
+    color: white;
+    background: #8b0000;
+    border: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    text-decoration: none;
+    padding: 5px 10px 5px 10px;
+    font-size: 15px;
+    color: black;
+    background: #8b0000;
+    border: none;
+    border-radius: 5px;
+}
+
+div.failure{
+    width: 30%;
+    align-self: center;
+    text-align:center;
+    color: #330000;
+    margin: auto;
+    padding: 10px;
+    border: 1px solid #B0C4DE;
+    background: #ff6666;
+    border-radius: 0px 0px 10px 10px;
+}
+
+div.success{
+    width: 30%;
+    align-self: center;
+    text-align:center;
+    color: green;
+    margin: auto;
+    padding: 10px;
+    border: 1px solid #B0C4DE;
+    background: #caff99;
+    border-radius: 0px 0px 10px 10px;
+}
+
+a.back_button {
+    text-decoration: none;
+    font: bold 11px Arial;
+    background-color: #8b0000;
+    color: white;
+    border-radius: 5px;
+    padding: 5px 10px 5px 10px;
+    border-top: 1px solid #CCCCCC;
+    border-right: 1px solid #333333;
+    border-bottom: 1px solid #333333;
+    border-left: 1px solid #CCCCCC;
+}
+
+a.back_button:hover {
+    text-decoration: none;
+    font: bold 11px Arial;
+    background-color: #8b0000;
+    color: black;
+    border-radius: 5px;
+    padding: 5px 10px 5px 10px;
+    border-top: 1px solid #CCCCCC;
+    border-right: 1px solid #333333;
+    border-bottom: 1px solid #333333;
+    border-left: 1px solid #CCCCCC;
+}
+
+.back_button_container {
+    text-align: right;
+    float: right;
+}
+
+.description_box {
+    -moz-box-sizing:border-box;
+    -webkit-box-sizing:border-box;
+    box-sizing:border-box;
+    display:block;/*reset from inline*/
+    width:100%;
+    margin:0;/*remove defaults*/
+    padding:4px;
+    background: white;
+    border:1px solid #333;
+    overflow-y:auto;/*resets IE*/
+    overflow-x:hidden;/*resets IE*/
+}
